@@ -43,3 +43,23 @@ make
 
 The project uses the `here` package to manage file paths across different 
 computers without relying on personal directory paths.
+## Build the Docker image
+
+Start Docker and run this command from the project directory:
+
+```bash
+docker build -t hasna1999/chd-report:latest .
+```
+
+## Generate the report with Docker
+
+On macOS or Linux, start Docker and run this command from the project directory:
+
+```bash
+make docker-report
+```
+
+This command pulls the image from [Docker Hub](https://hub.docker.com/r/hasna1999/chd-report) and writes the compiled report to `report/CHD.html`. If `report/` already contains files, move them elsewhere before running the command.
+
+
+
